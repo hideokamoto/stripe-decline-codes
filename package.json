@@ -48,6 +48,7 @@
   "bugs": {
     "url": "https://github.com/hideokamoto/stripe-decline-codes/issues"
   },
+  "homepage": "https://github.com/hideokamoto/stripe-decline-codes#readme",
   "keywords": [
     "stripe",
     "decline",
