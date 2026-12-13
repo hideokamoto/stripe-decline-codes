@@ -13,7 +13,7 @@
         "default": "./dist/index.mjs"
       },
       "require": {
-        "types": "./dist/index.d.ts",
+        "types": "./dist/index.d.cts",
         "default": "./dist/index.cjs"
       }
     }
@@ -25,7 +25,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "vite build && tsc -p tsconfig.build.json",
+    "build": "vite build && tsc -p tsconfig.build.json && cp dist/index.d.ts dist/index.d.cts",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:workers": "vitest run --config vitest.workers.config.ts",
@@ -48,6 +48,7 @@
   "bugs": {
     "url": "https://github.com/hideokamoto/stripe-decline-codes/issues"
   },
+  "homepage": "https://github.com/hideokamoto/stripe-decline-codes#readme",
   "keywords": [
     "stripe",
     "decline",
