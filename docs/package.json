@@ -12,7 +12,7 @@
   "dependencies": {
     "@astrojs/starlight": "^0.32.5",
     "astro": "^5.6.1",
-    "starlight-typedoc": "^0.21.5",
+    "starlight-typedoc": "^0.23.0",
     "typedoc": "^0.28.17",
     "typedoc-plugin-markdown": "^4.10.0"
   }
