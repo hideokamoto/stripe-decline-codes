@@ -10,7 +10,7 @@
     "typedoc": "typedoc"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.32.5",
+    "@astrojs/starlight": "^0.43.0",
     "astro": "^5.6.1",
     "starlight-typedoc": "^0.21.5",
     "typedoc": "^0.28.17",
