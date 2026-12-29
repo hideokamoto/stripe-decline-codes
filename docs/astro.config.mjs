@@ -22,9 +22,13 @@ export default defineConfig({
         root: { label: 'English', lang: 'en' },
         ja: { label: '日本語' },
       },
-      social: {
-        github: 'https://github.com/hideokamoto/stripe-decline-codes',
-      },
+      social: [
+        {
+          icon: 'github',
+          label: 'GitHub',
+          href: 'https://github.com/hideokamoto/stripe-decline-codes',
+        },
+      ],
       plugins: [
         starlightTypeDoc({
           entryPoints: ['../src/index.ts'],
@@ -63,7 +67,7 @@ export default defineConfig({
         {
           label: 'API Reference',
           translations: { ja: 'API リファレンス' },
-          autogenerate: { directory: 'api' },
+          items: [{ autogenerate: { directory: 'api' } }],
         },
       ],
       editLink: {
