@@ -1,4 +1,4 @@
-import fc from 'fast-check';
+import * as fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import { DECLINE_CODES } from './data/decline-codes';
 import type { DeclineCode, DeclineCodeInfo } from './index';
