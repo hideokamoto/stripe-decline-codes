@@ -91,7 +91,7 @@ Release notes live in GitHub Releases; `CHANGELOG.md` is frozen at 0.1.0.
 ## CI layout
 
 - PR/push validation: GitHub Actions `.github/workflows/ci.yml`
-  (lint / typecheck / test / build on Node 20/22)
+  (lint / typecheck / test / build on Node 22/24/26)
 - Docs site deploy: `.github/workflows/docs.yml` (npm project under `docs/`) —
   builds on PRs touching `docs/`, `src/`, or `docs-data/`; deploys on push only
 - docs-data freshness: `.github/workflows/docs-data.yml` — regenerates

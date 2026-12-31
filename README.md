@@ -364,7 +364,7 @@ This library includes all 50 Stripe decline codes:
 
 | Environment | Support |
 | --- | --- |
-| Node.js | >= 18 (tested on 20.x / 22.x in CI; the built output is ES2020 syntax + `Object.hasOwn`, so it works on 18.x but is not CI-verified) |
+| Node.js | 22.x, 24.x, and 26.x or later (22.x / 24.x / 26.x are tested in CI). [End-of-life](https://nodejs.org/en/about/previous-releases) versions are not supported |
 | Cloudflare Workers (workerd) | Verified via [@cloudflare/vitest-plugin](https://developers.cloudflare.com/workers/testing/vitest-integration/) runtime tests |
 | Other edge runtimes (Deno, Bun) | Should work (pure TypeScript, zero dependencies) but not CI-verified |
 | Module formats | ESM (`index.mjs`), CJS (`index.cjs`), TypeScript types (`index.d.ts`) |
